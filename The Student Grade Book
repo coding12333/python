@@ -1,0 +1,24 @@
+grade_book = {
+    "Shubhreet": 92,
+    "Alice": 84,
+    "Keira": 78,
+    "Saige": 72,
+    "Lily": 67,
+}
+total_score = 0
+for score in grade_book.values():
+    total_score += score
+
+class_average = total_score / len(grade_book)
+print("This is the class average", class_average)
+
+top_student = max(grade_book, key=grade_book.get)
+bottom_student = min(grade_book, key=grade_book.get)
+
+search_name = input("Enter a student's name to look up the student's grade:  ")
+student_grade = grade_book.get(search_name)
+
+if student_grade is not None:
+    print(search_name,"s grade is:",student_grade)
+else:
+    print(search_name,"s grade was not found in our grade book.")
