@@ -1,0 +1,27 @@
+#activity 1
+class student:
+    grade = 10
+    print("Hi I am a student of grade",grade)
+ob = student()
+
+#activity 2
+class Vehicle:
+    def __init__(self, max_speed, mileage):
+        self.max_speed = max_speed
+        self.mileage = mileage
+modelX = Vehicle(240, 18)
+print("Model Max Speed: ",modelX.max_speed)
+print("Model Mileage: ",modelX.mileage)
+#actvity 3
+class Parrot:
+    species = "bird"
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age 
+kiwi = Parrot("kiwi", 10)
+sunshine = Parrot("Sunshine", 15)
+
+print("Kiwi is a ",kiwi.species)
+print("Sunshine is a ",sunshine.species)
+print(kiwi.name,"is ",kiwi.age,"years old")
+print(sunshine.name,"is ",sunshine.age,"years old")
